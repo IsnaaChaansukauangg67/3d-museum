@@ -1,0 +1,46 @@
+"""
+Praktikum Grafika Komputer
+Museum Virtual Wireframe: Viewing, Kamera, Proyeksi, dan Clipping 3D
+
+Pipeline yang diimplementasikan (semua dihitung sendiri, tanpa library 3D):
+  Titik dunia -> [Viewing: matriks kamera] -> [Proyeksi: perspektif/ortografik]
+  -> [Clipping 3D: 6 bidang frustum] -> [Pembagian w] -> [Viewport: piksel layar]
+
+Kontrol:
+  W A S D     : maju / geser kiri / mundur / geser kanan
+  Panah       : menoleh (kiri/kanan) dan mendongak (atas/bawah)
+  Shift       : jalan lebih cepat
+  P           : ganti proyeksi perspektif <-> ortografik
+  C           : clipping aktif / mati (lihat efeknya di dekat dinding)
+  X           : tabrakan aktif / mati (mati = bisa menembus dinding)
+  - dan =     : kurangi / tambah FOV
+  [ dan ]     : kurangi / tambah jarak near plane
+  M           : tampilkan / sembunyikan denah
+  H           : tampilkan / sembunyikan bantuan
+  R           : reset kamera
+  ESC         : keluar
+"""
+
+"""
+Praktikum Grafika Komputer
+Museum Virtual Wireframe: Viewing, Kamera, Proyeksi, dan Clipping 3D
+
+Pipeline yang diimplementasikan (semua dihitung sendiri, tanpa library 3D):
+  Titik dunia -> [Viewing: matriks kamera] -> [Proyeksi: perspektif/ortografik]
+  -> [Clipping 3D: 6 bidang frustum] -> [Pembagian w] -> [Viewport: piksel layar]
+
+Kontrol:
+  W A S D     : maju / geser kiri / mundur / geser kanan
+  Panah       : menoleh (kiri/kanan) dan mendongak (atas/bawah)
+  Shift       : jalan lebih cepat
+  P           : ganti proyeksi perspektif <-> ortografik
+  C           : clipping aktif / mati (lihat efeknya di dekat dinding)
+  X           : tabrakan aktif / mati (mati = bisa menembus dinding)
+  - dan =     : kurangi / tambah FOV
+  [ dan ]     : kurangi / tambah jarak near plane
+  M           : tampilkan / sembunyikan denah
+  H           : tampilkan / sembunyikan bantuan
+  R           : reset kamera
+  ESC         : keluar
+"""
+
