@@ -1,37 +1,38 @@
-# Museum Virtual Wireframe: Viewing, Kamera, Proyeksi, dan Clipping 3D
+# 3D Museum Enhanced — OpenGL Edition
 
-## Deskripsi
-Aplikasi 3D wireframe berupa ruang museum (dinding, kolom, patung, bingkai lukisan)
-yang dapat dijelajahi dengan kamera orang pertama. Seluruh pipeline grafika 3D
-dihitung sendiri tanpa library 3D; Pygame hanya dipakai untuk membuka jendela
-dan menggambar garis 2D.
+## Setup (Windows / VS Code)
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+If activation is blocked:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
 
-## Konsep yang Diterapkan
-1. Viewing (kamera): matriks view dari posisi, yaw, dan pitch
-2. Proyeksi: perspektif dan ortografik (matriks 4x4)
-3. Clipping 3D: Liang-Barsky terhadap 6 bidang frustum di ruang clip
-4. Pembagian w dan transformasi viewport ke piksel layar
-5. Tabrakan sederhana (AABB) dan denah (minimap) dengan visualisasi frustum
-
-## Kontrol
-| Tombol | Fungsi |
-|---|---|
-| W A S D | Maju / geser kiri / mundur / geser kanan |
-| Panah | Menoleh dan mendongak |
-| P | Ganti proyeksi perspektif / ortografik |
-| C | Clipping aktif / mati |
-| X | Tabrakan aktif / mati |
-| - dan = | Kurangi / tambah FOV |
-| [ dan ] | Kurangi / tambah near plane |
-| M, H, R, ESC | Denah, bantuan, reset, keluar |
-
-## Cara Menjalankan
-```bash
-pip install -r requirements.txt
+## Run
+```powershell
 python main.py
 ```
-Catatan: untuk Python 3.14 ke atas gunakan `pip install pygame-ce`.
+or `python main_gl.py`.
 
-## Anggota Kelompok
-- Nama 1 (NIM)
-- Nama 2 (NIM)
+## Controls
+- W/S: move forward/back
+- A/D: strafe left/right
+- Arrow keys: look around
+- Hold left mouse button and drag: look around
+- +/-: adjust field of view
+- M: toggle minimap
+- R: reset camera
+- Dekati objek atau klik objek: tampilkan judul & keterangan karya
+- ESC: exit
+
+## Requirements
+- Python 3.10+
+- GPU / driver supporting OpenGL 3.3 Core
+- No Numba required
+
+This is a clean enhanced OpenGL implementation scaffold. To preserve all unique original museum exhibits and project assets, merge the original project's scene-specific models and textures into `build_scene()` and `assets/` after checking the original source.
